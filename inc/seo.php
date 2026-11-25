@@ -24,8 +24,9 @@ defined( 'ABSPATH' ) || exit;
  * The Between the Lines FAQ, as shown on the page and in its structured
  * data, word for word.
  *
- * Prices and dates here are typed copy, not read from the trips. If the
- * Marrakesh price or dates change, change them here too.
+ * Dates here are typed copy, not read from the trips. If a volume's dates
+ * change, change them here too. Prices are deliberately left out, so they
+ * only ever live on the trips.
  *
  * @return array[] Each [ 'question' => …, 'answer' => … ].
  */
@@ -54,10 +55,6 @@ function jj_btl_faqs() {
         [
             'question' => __( 'What is the No-Rush Policy?', 'jaiye-journeys' ),
             'answer'   => __( 'We hold the whole property for the residency, so you keep your room on your last day. No 10am checkout. Take one last swim and leave when you\'re ready.', 'jaiye-journeys' ),
-        ],
-        [
-            'question' => __( 'How much does it cost?', 'jaiye-journeys' ),
-            'answer'   => __( 'Marrakesh starts from £2,850 per person sharing, or £3,500 for a solo room. People on The List get early access pricing.', 'jaiye-journeys' ),
         ],
         [
             'question' => __( 'How many guests come?', 'jaiye-journeys' ),

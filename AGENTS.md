@@ -208,8 +208,8 @@ triggers the "JJ: General welcome" flow.
 ### Search and AI readability (October 2026)
 
 - `inc/seo.php`: the Between the Lines FAQ copy (`jj_btl_faqs()`, used by
-  the page, its FAQPage JSON-LD and llms.txt; its prices and dates are typed
-  copy, so update them by hand), structured data added to **Rank Math's**
+  the page, its FAQPage JSON-LD and llms.txt; its dates are typed copy, so update
+  them by hand; it has no prices, by the owner's choice, so don't add one), structured data added to **Rank Math's**
   graph through `rank_math/json_ld` (FAQPage on the BTL page; one Event per
   chapter on the Marrakesh and Sintra trip pages only, listed by slug in
   `JJ_EVENT_TRIP_SLUGS`, with an Offer only while On sale), the alt-text
