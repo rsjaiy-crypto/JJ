@@ -24,9 +24,8 @@ defined( 'ABSPATH' ) || exit;
  * The Between the Lines FAQ, as shown on the page and in its structured
  * data, word for word.
  *
- * Dates here are typed copy, not read from the trips. If a volume's dates
- * change, change them here too. Prices are deliberately left out, so they
- * only ever live on the trips.
+ * Prices and dates are deliberately left out, so they only ever live on
+ * the trips and nothing here needs updating when they change.
  *
  * @return array[] Each [ 'question' => …, 'answer' => … ].
  */
@@ -46,7 +45,7 @@ function jj_btl_faqs() {
         ],
         [
             'question' => __( 'Where are the retreats?', 'jaiye-journeys' ),
-            'answer'   => __( 'Volume 1 takes place in Marrakesh, Morocco, in March 2027. Volume 2 takes place in Sintra, Portugal, in October 2027.', 'jaiye-journeys' ),
+            'answer'   => __( 'Volume 1 takes place in Marrakesh, Morocco, and Volume 2 in Sintra, Portugal. Each retreat\'s page has its current dates.', 'jaiye-journeys' ),
         ],
         [
             'question' => __( 'How long is each residency?', 'jaiye-journeys' ),
