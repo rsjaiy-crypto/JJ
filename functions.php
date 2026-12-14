@@ -331,6 +331,20 @@ add_action( 'wp_head', 'jaiye_favicon' );
 
 
 // ============================================================
+// Site verification
+// Public tags that prove ownership of jaiyejourneys.com to other
+// services. Leave them in place after verifying: some services
+// re-check later.
+// ============================================================
+
+function jaiye_site_verification() {
+    // ChatGPT business profile (chatgpt.com/business-hub)
+    echo '<meta name="business-profile-verification" content="ikQYc-RM_2Plb28uiXiOeeSvV_nsPsUeFti5dn120kk">' . "\n";
+}
+add_action( 'wp_head', 'jaiye_site_verification', 1 );
+
+
+// ============================================================
 // GA4 Tracking
 // Gated by cookie consent — only fires once the visitor has
 // accepted via the cookie banner. Won't retroactively fire if
