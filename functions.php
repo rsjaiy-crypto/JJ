@@ -233,36 +233,6 @@ function jaiye_fallback_nav_menu() {
         );
     }
 
-    // Services dropdown: Ticketing Desk (Tally), Business Desk, Private Groups & Celebrations.
-    $bd_page  = get_page_by_path( 'business-desk' );
-    $bd_url   = $bd_page ? get_permalink( $bd_page->ID ) : home_url( '/business-desk/' );
-    $pgc_page = get_page_by_path( 'private-groups-celebrations' );
-    $pgc_url  = $pgc_page ? get_permalink( $pgc_page->ID ) : home_url( '/private-groups-celebrations/' );
-    ?>
-    <li class="menu-item menu-item--has-dropdown">
-      <button type="button" class="site-nav__dropdown-trigger" aria-expanded="false" aria-controls="services-submenu">
-        <?php esc_html_e( 'Services', 'jaiye-journeys' ); ?>
-        <span class="site-nav__dropdown-caret" aria-hidden="true">&#9662;</span>
-      </button>
-      <ul class="site-nav__submenu" id="services-submenu">
-        <li>
-          <a href="<?php echo esc_url( 'https://tally.so/r/eq6rp0' ); ?>" target="_blank" rel="noopener">
-            <?php esc_html_e( 'The Ticketing Desk', 'jaiye-journeys' ); ?>
-          </a>
-        </li>
-        <li>
-          <a href="<?php echo esc_url( $bd_url ); ?>">
-            <?php esc_html_e( 'The Business Desk', 'jaiye-journeys' ); ?>
-          </a>
-        </li>
-        <li>
-          <a href="<?php echo esc_url( $pgc_url ); ?>">
-            <?php esc_html_e( 'Private Groups & Celebrations', 'jaiye-journeys' ); ?>
-          </a>
-        </li>
-      </ul>
-    </li>
-    <?php
     foreach ( $trailing_items as $slug => $label ) {
         // The Journal sits before Contact once a Posts page is set.
         if ( 'contact' === $slug && jj_journal_ready() ) {
@@ -406,12 +376,16 @@ add_action( 'wp_footer', 'jaiye_klaviyo_tracking' );
 // Old addresses that should send visitors (and Google) to a
 // new page for good. Add a line to the list: old path => new
 // path, both starting and ending with a slash. Any ?query on
-// the old address (e.g. UTM tags) is carried across.
+// the old address (e.g. UTM tags) is carried across. A new
+// address on another site is written out in full.
 // ============================================================
 
 function jaiye_redirects() {
     return [
         '/btl-essaouira-edit/' => '/trips/btl-marrakech/',
+        // Personal, private group and corporate travel moved to The Jaiye Concierge.
+        '/private-groups-celebrations/' => 'https://thejaiyeconcierge.com/services/#groups',
+        '/business-desk/'               => 'https://thejaiyeconcierge.com/services/#business',
     ];
 }
 
@@ -424,6 +398,12 @@ function jaiye_do_redirects() {
             continue;
         }
         $query = wp_parse_url( $_SERVER['REQUEST_URI'], PHP_URL_QUERY );
+        if ( 0 === strpos( $to, 'https://' ) ) {
+            list( $url, $hash ) = array_pad( explode( '#', $to, 2 ), 2, '' );
+            // wp_redirect: these go to our own other site, from the fixed list above.
+            wp_redirect( $url . ( $query ? '?' . $query : '' ) . ( $hash ? '#' . $hash : '' ), 301 ); // phpcs:ignore WordPress.Security.SafeRedirect
+            exit;
+        }
         wp_safe_redirect( home_url( $to ) . ( $query ? '?' . $query : '' ), 301 );
         exit;
     }
@@ -431,3 +411,13 @@ function jaiye_do_redirects() {
 // Before WordPress's own canonical redirect, which might otherwise send an
 // old address somewhere else first.
 add_action( 'template_redirect', 'jaiye_do_redirects', 1 );
+
+// Keep redirected addresses out of Rank Math's sitemap.
+function jaiye_redirects_out_of_sitemap( $url ) {
+    if ( ! is_array( $url ) || empty( $url['loc'] ) ) {
+        return $url;
+    }
+    $path = '/' . trim( strtolower( (string) wp_parse_url( $url['loc'], PHP_URL_PATH ) ), '/' ) . '/';
+    return isset( jaiye_redirects()[ $path ] ) ? false : $url;
+}
+add_filter( 'rank_math/sitemap/entry', 'jaiye_redirects_out_of_sitemap' );

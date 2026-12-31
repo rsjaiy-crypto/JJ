@@ -23,7 +23,7 @@
           </div>
 
           <p class="site-footer__tagline">
-            <?php esc_html_e( 'Curated travel to enjoy life. We handle the admin so you can focus on the enjoyment.', 'jaiye-journeys' ); ?>
+            <?php esc_html_e( 'Small group trips and reading retreats for people who want to enjoy life.', 'jaiye-journeys' ); ?>
           </p>
 
           <nav aria-label="<?php esc_attr_e( 'Footer navigation', 'jaiye-journeys' ); ?>">

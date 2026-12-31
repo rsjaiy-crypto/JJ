@@ -35,17 +35,17 @@ get_header();
     <div class="container fp-hero__inner">
       <div class="fp-hero__content">
         <h1 class="fp-hero__heading">
-          <?php esc_html_e( 'Curated Travel', 'jaiye-journeys' ); ?><br>
+          <?php esc_html_e( 'Group Travel', 'jaiye-journeys' ); ?><br>
           <?php esc_html_e( 'to Enjoy Life.', 'jaiye-journeys' ); ?>
         </h1>
         <p class="fp-hero__sub">
-          <?php esc_html_e( 'The trip everyone remembers. The planning nobody sees.', 'jaiye-journeys' ); ?>
+          <?php esc_html_e( 'Small group trips and reading retreats, hosted by Steph. Come on your own and go home with new friends.', 'jaiye-journeys' ); ?>
         </p>
         <a
-          href="<?php echo esc_url( home_url( '/contact/' ) ); ?>"
+          href="<?php echo esc_url( home_url( '/our-journeys/' ) ); ?>"
           class="btn btn--plan-trip"
         >
-          <?php esc_html_e( 'Plan My Trip', 'jaiye-journeys' ); ?>
+          <?php esc_html_e( 'See the Trips', 'jaiye-journeys' ); ?>
         </a>
       </div>
     </div>
@@ -59,34 +59,9 @@ get_header();
        ============================================================ -->
   <section
     class="fp-pathways"
-    aria-label="<?php esc_attr_e( 'How we can help you travel', 'jaiye-journeys' ); ?>"
+    aria-label="<?php esc_attr_e( 'Ways to travel with us', 'jaiye-journeys' ); ?>"
   >
     <div class="fp-pathways__grid">
-
-      <article class="fp-pathway">
-        <div class="fp-pathway__media">
-          <img
-            src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/pathway-fit.jpg' ); ?>"
-            alt="<?php esc_attr_e( 'Solo traveller exploring a sunlit destination', 'jaiye-journeys' ); ?>"
-            class="fp-pathway__img"
-            loading="lazy"
-          >
-        </div>
-        <div class="fp-pathway__content">
-          <h2 class="fp-pathway__title">
-            <?php esc_html_e( 'Plan My Journey', 'jaiye-journeys' ); ?>
-          </h2>
-          <p class="fp-pathway__desc">
-            <?php esc_html_e( 'Bespoke, fully managed itineraries built around your pace and preferences.', 'jaiye-journeys' ); ?>
-          </p>
-          <a
-            href="<?php echo esc_url( home_url( '/contact/' ) ); ?>"
-            class="btn btn--ghost"
-          >
-            <?php esc_html_e( 'Get Started', 'jaiye-journeys' ); ?>
-          </a>
-        </div>
-      </article>
 
       <article class="fp-pathway">
         <div class="fp-pathway__media">
@@ -102,13 +77,38 @@ get_header();
             <?php esc_html_e( 'Join a Group Trip', 'jaiye-journeys' ); ?>
           </h2>
           <p class="fp-pathway__desc">
-            <?php esc_html_e( 'Curated small-group journeys to extraordinary destinations, with like-minded travellers.', 'jaiye-journeys' ); ?>
+            <?php esc_html_e( 'Somewhere worth the flight, with a small group, good food and time to take it all in.', 'jaiye-journeys' ); ?>
           </p>
           <a
             href="<?php echo esc_url( home_url( '/our-journeys/#group-trips' ) ); ?>"
             class="btn btn--ghost"
           >
-            <?php esc_html_e( 'View Group Trips', 'jaiye-journeys' ); ?>
+            <?php esc_html_e( 'See the Group Trips', 'jaiye-journeys' ); ?>
+          </a>
+        </div>
+      </article>
+
+      <article class="fp-pathway">
+        <div class="fp-pathway__media">
+          <img
+            src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/btl-reading-pool.jpg' ); ?>"
+            alt="<?php esc_attr_e( 'An open book beside a clear blue pool', 'jaiye-journeys' ); ?>"
+            class="fp-pathway__img"
+            loading="lazy"
+          >
+        </div>
+        <div class="fp-pathway__content">
+          <h2 class="fp-pathway__title">
+            <?php esc_html_e( 'Join a Reading Retreat', 'jaiye-journeys' ); ?>
+          </h2>
+          <p class="fp-pathway__desc">
+            <?php esc_html_e( 'Between the Lines is our six-day retreat for readers. Bring a book, and find people to talk to about it.', 'jaiye-journeys' ); ?>
+          </p>
+          <a
+            href="<?php echo esc_url( home_url( '/between-the-lines/' ) ); ?>"
+            class="btn btn--ghost"
+          >
+            <?php esc_html_e( 'See the Retreats', 'jaiye-journeys' ); ?>
           </a>
         </div>
       </article>
@@ -118,55 +118,53 @@ get_header();
 
 
   <!-- ============================================================
-       3. SERVICES STRIP
+       3. WHY COME WITH US
        Accordion on mobile (js/services.js).
        3-column grid on tablet, 5-column on desktop.
        ============================================================ -->
   <section
     class="fp-services"
-    aria-label="<?php esc_attr_e( 'Our services', 'jaiye-journeys' ); ?>"
+    aria-label="<?php esc_attr_e( 'What a trip with us is like', 'jaiye-journeys' ); ?>"
   >
     <div class="container">
 
       <header class="section-header section-header--center">
         <p class="overline">
-          <?php esc_html_e( 'What We Do', 'jaiye-journeys' ); ?>
+          <?php esc_html_e( 'Why Come With Us', 'jaiye-journeys' ); ?>
         </p>
         <h2 class="section-header__title">
-          <?php esc_html_e( 'Every Detail, Handled', 'jaiye-journeys' ); ?>
+          <?php esc_html_e( 'You Bring Yourself', 'jaiye-journeys' ); ?>
         </h2>
       </header>
 
       <?php
       // On phones these become an accordion (js/services.js): the title
-      // opens the description, with a link through to the service.
+      // opens the description, with a link through to more about it.
       $services = [
           [
-              'title'   => __( 'The Ticketing Desk', 'jaiye-journeys' ),
-              'url'     => 'https://tally.so/r/eq6rp0',
-              'new_tab' => true,
-              'desc'    => __( 'Flights, transfers, and logistics, sourced and booked for you.', 'jaiye-journeys' ),
-              'popular' => true,
+              'title' => __( 'Come On Your Own', 'jaiye-journeys' ),
+              'url'   => home_url( '/faq/' ),
+              'desc'  => __( 'You don\'t need to wait for the group chat to agree on dates. Book your place, and meet everyone when you get there.', 'jaiye-journeys' ),
           ],
           [
-              'title' => __( 'The Hotel Edit', 'jaiye-journeys' ),
-              'url'   => '/contact/',
-              'desc'  => __( 'Handpicked stays that match your style, budget, and travel story.', 'jaiye-journeys' ),
+              'title' => __( 'Find Your People', 'jaiye-journeys' ),
+              'url'   => home_url( '/our-journeys/' ),
+              'desc'  => __( 'Shared dinners, long journeys and days out are where the friendships start. The groups are small enough to get to know everyone.', 'jaiye-journeys' ),
           ],
           [
-              'title' => __( 'The Signature Itinerary', 'jaiye-journeys' ),
-              'url'   => '/contact/',
-              'desc'  => __( 'A fully crafted day-by-day journey, designed entirely around you.', 'jaiye-journeys' ),
+              'title' => __( 'Hosted by Steph', 'jaiye-journeys' ),
+              'url'   => home_url( '/about/' ),
+              'desc'  => __( 'Steph plans the trip and comes with you, so there\'s always a familiar face to ask.', 'jaiye-journeys' ),
           ],
           [
-              'title' => __( 'Private Groups & Celebrations', 'jaiye-journeys' ),
-              'url'   => home_url( '/private-groups-celebrations/' ),
-              'desc'  => __( 'Milestone moments curated for groups: birthdays, honeymoons, and corporate retreats.', 'jaiye-journeys' ),
+              'title' => __( 'It\'s All Arranged', 'jaiye-journeys' ),
+              'url'   => home_url( '/our-journeys/' ),
+              'desc'  => __( 'Your stay, airport transfers and the group days out are included. Each trip page lists exactly what\'s in and what isn\'t.', 'jaiye-journeys' ),
           ],
           [
-              'title' => __( 'The Business Desk', 'jaiye-journeys' ),
-              'url'   => home_url( '/business-desk/' ),
-              'desc'  => __( 'Dedicated travel management for growing teams: one point of contact, VIP perks, and every logistics headache handled.', 'jaiye-journeys' ),
+              'title' => __( 'Time to Rest', 'jaiye-journeys' ),
+              'url'   => home_url( '/our-journeys/' ),
+              'desc'  => __( 'There\'s room in the plan for a slow morning, a nap or a wander by yourself. You\'re on holiday.', 'jaiye-journeys' ),
           ],
       ];
       ?>
@@ -230,13 +228,13 @@ get_header();
             <?php esc_html_e( 'About Jaiye Journeys', 'jaiye-journeys' ); ?>
           </p>
           <h2 class="fp-about__heading">
-            <?php esc_html_e( 'Travel That Feels Like You', 'jaiye-journeys' ); ?>
+            <?php esc_html_e( 'Enjoy Life, Together', 'jaiye-journeys' ); ?>
           </h2>
           <p class="fp-about__body">
-            <?php esc_html_e( 'Jaiye Journeys was born out of a simple belief: travel should be a joy from the very first step of planning, not a source of overwhelm. Founded by Steph, a passionate traveller and detail-obsessed planner, we take care of every logistical layer so your only job is to show up and enjoy.', 'jaiye-journeys' ); ?>
+            <?php esc_html_e( 'Jaiye means enjoy life. Steph started Jaiye Journeys to create trips people will talk about for the rest of their lives, after a year of leading groups through 12 countries with Remote Year.', 'jaiye-journeys' ); ?>
           </p>
           <p class="fp-about__body">
-            <?php esc_html_e( 'Whether you are chasing a solo adventure, planning a group celebration, or dreaming of a destination you have never quite made it to - we make it happen, beautifully.', 'jaiye-journeys' ); ?>
+            <?php esc_html_e( 'The trips are designed with women in mind, and everyone is welcome. We want you to come home rested, with new friends, a new perspective and one question: where are we going next?', 'jaiye-journeys' ); ?>
           </p>
           <a
             href="<?php echo esc_url( home_url( '/about/' ) ); ?>"
@@ -278,7 +276,7 @@ get_header();
       <div
         class="fp-testimonials__track"
         role="list"
-        aria-label="<?php esc_attr_e( 'Client testimonials', 'jaiye-journeys' ); ?>"
+        aria-label="<?php esc_attr_e( 'Guest testimonials', 'jaiye-journeys' ); ?>"
       >
 
         <article class="fp-testimonial" role="listitem">
@@ -303,29 +301,9 @@ get_header();
 
         <article class="fp-testimonial" role="listitem">
           <blockquote class="fp-testimonial__quote">
-            <p><?php esc_html_e( 'How streamlined the planning and booking process can actually be. I was contacted every step of the way.', 'jaiye-journeys' ); ?></p>
-            <footer class="fp-testimonial__footer">
-              <cite class="fp-testimonial__cite">Sam S, London, UK</cite>
-              <p class="fp-testimonial__stars" role="img" aria-label="<?php esc_attr_e( '5 out of 5 stars', 'jaiye-journeys' ); ?>">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
-            </footer>
-          </blockquote>
-        </article>
-
-        <article class="fp-testimonial" role="listitem">
-          <blockquote class="fp-testimonial__quote">
             <p><?php esc_html_e( 'Steph helped me navigate almost everything a traveller considers a nightmare, including a stolen passport in a foreign country where we didn\'t speak the language. We needed an emergency visa and an emergency passport, sorted within 24 to 36 hours.', 'jaiye-journeys' ); ?></p>
             <footer class="fp-testimonial__footer">
               <cite class="fp-testimonial__cite">Ron S, Nitro, West Virginia</cite>
-              <p class="fp-testimonial__stars" role="img" aria-label="<?php esc_attr_e( '5 out of 5 stars', 'jaiye-journeys' ); ?>">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
-            </footer>
-          </blockquote>
-        </article>
-
-        <article class="fp-testimonial" role="listitem">
-          <blockquote class="fp-testimonial__quote">
-            <p><?php esc_html_e( 'You took the stress off me and saved me time. Your knowledge made the whole process feel effortless.', 'jaiye-journeys' ); ?></p>
-            <footer class="fp-testimonial__footer">
-              <cite class="fp-testimonial__cite">Vash N., Scotland, UK</cite>
               <p class="fp-testimonial__stars" role="img" aria-label="<?php esc_attr_e( '5 out of 5 stars', 'jaiye-journeys' ); ?>">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
             </footer>
           </blockquote>

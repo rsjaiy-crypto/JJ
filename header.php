@@ -52,20 +52,20 @@
 
         <!-- CTA inside nav drawer on mobile -->
         <a
-          href="<?php echo esc_url( home_url( '/contact/' ) ); ?>"
+          href="<?php echo esc_url( home_url( '/our-journeys/' ) ); ?>"
           class="btn btn--plan-trip site-nav__cta-mobile"
         >
-          <?php esc_html_e( 'Plan My Trip', 'jaiye-journeys' ); ?>
+          <?php esc_html_e( 'See the Trips', 'jaiye-journeys' ); ?>
         </a>
       </nav>
 
       <!-- CTA button (desktop only) -------------------------->
       <a
-        href="<?php echo esc_url( home_url( '/contact/' ) ); ?>"
+        href="<?php echo esc_url( home_url( '/our-journeys/' ) ); ?>"
         class="btn btn--plan-trip site-header__cta-desktop"
-        aria-label="<?php esc_attr_e( 'Plan My Trip: contact us', 'jaiye-journeys' ); ?>"
+        aria-label="<?php esc_attr_e( 'See the trips', 'jaiye-journeys' ); ?>"
       >
-        <?php esc_html_e( 'Plan My Trip', 'jaiye-journeys' ); ?>
+        <?php esc_html_e( 'See the Trips', 'jaiye-journeys' ); ?>
       </a>
 
       <!-- Hamburger toggle (mobile only) -------------------->
@@ -125,7 +125,7 @@
   max-width: 120px; /* mobile */
 }
 
-/* Plan My Trip CTA */
+/* See the Trips CTA */
 .btn--plan-trip {
   display: inline-flex;
   align-items: center;
@@ -456,6 +456,23 @@ body.nav-is-open::before {
   .site-nav__list .menu-item a {
     font-size: 13px;
     padding: var(--space-2) 0;
+  }
+}
+
+/* Small tablets: tighten the header so the button fits */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .site-nav__list {
+    gap: 11px;
+  }
+
+  .site-nav__list .menu-item a {
+    font-size: 12px;
+    letter-spacing: 0.03em;
+  }
+
+  .site-header__cta-desktop.btn--plan-trip {
+    padding-inline: 12px;
+    white-space: nowrap;
   }
 }
 </style>

@@ -5,35 +5,6 @@
 
 get_header();
 
-$partners = [
-  'partner-Virtuoso.png'                          => 'Virtuoso',
-  'partner-Four-Seasons.png'                      => 'Four Seasons',
-  'partner-rosewood.png'                          => 'Rosewood Hotels',
-  'partner-The_Leading_Hotels-of-the-World.png'   => 'The Leading Hotels of the World',
-  'partner-Oetker-Collection.png'                 => 'Oetker Collection',
-  'partner-dorchester-collection.png'             => 'Dorchester Collection',
-  'partner-belmond-bellini-club.png'              => 'Belmond Bellini Club',
-  'partner-one-only.png'                          => 'One&Only Resorts',
-  'partner-Design-Hotels.png'                     => 'Design Hotels',
-  'partner-Hyatt-Prive.png'                       => 'Hyatt Privé',
-  'partner-hilton-impresario.png'                 => 'Hilton Impresario',
-  'partner-InterContinental-Hotels-Group-Logo.png'=> 'InterContinental Hotels Group',
-  'partner-jumeirah.png'                          => 'Jumeirah',
-  'partner-Standard-Hotels.png'                   => 'Standard Hotels',
-  'partner-firmdale.png'                          => 'Firmdale Hotels',
-  'partner-slh.png'                               => 'Small Luxury Hotels of the World',
-  'partner-preferred-hotels-and-resorts.png'      => 'Preferred Hotels & Resorts',
-  'partner-relais.png'                            => 'Relais & Châteaux',
-  'partner-Fontenille.png'                        => 'Fontenille',
-  'partner-COOLROOMS.png'                         => 'Coolrooms',
-  'partner-Club1897.png'                          => 'Club 1897',
-  'partner-Couture.png'                           => 'Couture Hotels',
-  'partner-Omni.png'                              => 'Omni Hotels',
-  'partner-RF.Knights.Black.png'                  => 'RF Knights',
-  'partner-fan-club.png'                          => 'Fan Club',
-  'partner-mercer.png'                            => 'Mercer Collection',
-  'partner-pennclub.png'                          => 'Penn Club',
-];
 ?>
 
 <main id="main-content" class="site-main">
@@ -65,7 +36,7 @@ $partners = [
           <?php esc_html_e( "Hey, I'm Steph.", 'jaiye-journeys' ); ?>
         </h1>
         <p class="ab-hero__sub">
-          <?php esc_html_e( 'Founder, curator, and the person who handles everything so you don\'t have to.', 'jaiye-journeys' ); ?>
+          <?php esc_html_e( 'I plan the trips, I host them, and I\'m there with you.', 'jaiye-journeys' ); ?>
         </p>
       </div>
     </div>
@@ -87,7 +58,7 @@ $partners = [
         <?php esc_html_e( 'Jaiye means enjoy life. That is not a brand name. It is a life philosophy.', 'jaiye-journeys' ); ?>
       </blockquote>
       <p class="ab-intro__body">
-        <?php esc_html_e( 'I am Regina Stephanie Jaiyeola, known professionally as Regina Jaiy, known personally as Steph. I am a Nigerian-British creative, traveller, and the founder of Jaiye Journeys. I built this for people who love to travel but hate the logistics. People like me.', 'jaiye-journeys' ); ?>
+        <?php esc_html_e( 'I am Regina Stephanie Jaiyeola, known professionally as Regina Jaiy, known personally as Steph. I am a Nigerian-British creative, traveller, and the founder of Jaiye Journeys. I started it to create trips people will talk about for the rest of their lives.', 'jaiye-journeys' ); ?>
       </p>
     </div>
 
@@ -129,16 +100,16 @@ $partners = [
           <?php esc_html_e( 'I have always been a traveller. Growing up in a Nigerian family where movement was part of life, I learned early that travel is not just about the destination, it is about what it does to you. The way it shifts your perspective, expands your world, and reminds you what actually matters.', 'jaiye-journeys' ); ?>
         </p>
         <p>
-          <?php esc_html_e( 'My career took me through over a decade in media and creative production. As Fashion Editor and Creative Director at GUAP Magazine, I directed national campaigns for Nike and Adidas, produced shoots across multiple countries, and learned that the details are everything. The flow of a day, the atmosphere of a space, the quality of what people experience - these things are not accidents. They are designed.', 'jaiye-journeys' ); ?>
+          <?php esc_html_e( 'My career took me through over a decade in media and creative production. As Fashion Editor and Creative Director at GUAP Magazine, I directed national campaigns for Nike and Adidas, produced shoots across multiple countries, and learned that the details are everything. The flow of a day, the atmosphere of a space, the quality of what people experience: these things are not accidents. They are designed.', 'jaiye-journeys' ); ?>
         </p>
         <p>
-          <?php esc_html_e( 'From GUAP I moved into media planning at Hearst UK, working across some of the most iconic titles in British publishing - Cosmopolitan, Elle, Harper\'s Bazaar, Elle Decoration, and Women\'s Health. Managing campaigns at that scale taught me how budgets work, how brands think, and how to connect the right message with the right audience. It also gave me an understanding of the commercial side of storytelling that most creative directors never get.', 'jaiye-journeys' ); ?>
+          <?php esc_html_e( 'From GUAP I moved into media planning at Hearst UK, working across some of the most iconic titles in British publishing: Cosmopolitan, Elle, Harper\'s Bazaar, Elle Decoration, and Women\'s Health. Managing campaigns at that scale taught me how budgets work, how brands think, and how to connect the right message with the right audience. It also gave me an understanding of the commercial side of storytelling that most creative directors never get.', 'jaiye-journeys' ); ?>
         </p>
         <p>
           <?php esc_html_e( 'Then came Remote Year: twelve countries, one year, and the most intensive education in group travel logistics I could have asked for. Managing the human complexity of moving a community of people across the world taught me things no course could. It also confirmed something I had suspected for a while: I am very good at this, and I genuinely love it.', 'jaiye-journeys' ); ?>
         </p>
         <p>
-          <?php esc_html_e( 'Jaiye Journeys was born out of a simple belief. Travel should be a joy from the very first step of planning, not a source of overwhelm. I handle the work so you can focus on the enjoyment. That is the whole thing.', 'jaiye-journeys' ); ?>
+          <?php esc_html_e( 'Years before that, I went to Seville by myself for three months, joined a group and came home with friends for life. That is what I want for you. I started Jaiye Journeys so you could turn up on your own, enjoy yourself properly, and leave rested, with new friends and a new way of looking at things.', 'jaiye-journeys' ); ?>
         </p>
       </div>
     </div>
@@ -152,12 +123,12 @@ $partners = [
        ============================================================ -->
   <section
     class="ab-credentials"
-    aria-label="<?php esc_attr_e( 'The producer behind the journey', 'jaiye-journeys' ); ?>"
+    aria-label="<?php esc_attr_e( 'What Steph brings to a trip', 'jaiye-journeys' ); ?>"
   >
     <div class="container">
 
       <h2 class="ab-credentials__heading">
-        <?php esc_html_e( 'The Producer Behind the Journey', 'jaiye-journeys' ); ?>
+        <?php esc_html_e( 'What I Bring With Me', 'jaiye-journeys' ); ?>
       </h2>
 
       <ul class="ab-credentials__grid" role="list">
@@ -175,7 +146,7 @@ $partners = [
         <li class="ab-credential">
           <span class="ab-credential__number" aria-hidden="true">02</span>
           <h3 class="ab-credential__title">
-            <?php esc_html_e( 'Global Logistics', 'jaiye-journeys' ); ?>
+            <?php esc_html_e( 'Leading Groups', 'jaiye-journeys' ); ?>
           </h3>
           <p class="ab-credential__detail">
             <?php esc_html_e( 'Remote Year Community Leader across 12+ countries. Managing the human complexity of group travel is not new to me.', 'jaiye-journeys' ); ?>
@@ -185,10 +156,10 @@ $partners = [
         <li class="ab-credential">
           <span class="ab-credential__number" aria-hidden="true">03</span>
           <h3 class="ab-credential__title">
-            <?php esc_html_e( 'Industry Access', 'jaiye-journeys' ); ?>
+            <?php esc_html_e( 'People on the Ground', 'jaiye-journeys' ); ?>
           </h3>
           <p class="ab-credential__detail">
-            <?php esc_html_e( 'Certified FORA travel advisor. My clients access VIP perks, supplier partnerships, and upgrades simply not available when booking direct.', 'jaiye-journeys' ); ?>
+            <?php esc_html_e( 'I work with local people I know and have travelled with. They show us their home the way they\'d show a friend.', 'jaiye-journeys' ); ?>
           </p>
         </li>
 
@@ -208,98 +179,7 @@ $partners = [
 
 
   <!-- ============================================================
-       5. FORA SECTION
-       Deep green background. Centred.
-       ============================================================ -->
-  <section
-    class="ab-fora"
-    aria-label="<?php esc_attr_e( 'Powered by FORA', 'jaiye-journeys' ); ?>"
-  >
-    <div class="container">
-      <div class="ab-fora__inner">
-
-        <p class="overline ab-fora__eyebrow">
-          <?php esc_html_e( 'Powered By', 'jaiye-journeys' ); ?>
-        </p>
-
-        <img
-          src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/Fora-Vector.png' ); ?>"
-          alt=""
-          class="ab-fora__monogram"
-          loading="lazy"
-          aria-hidden="true"
-        >
-
-        <img
-          src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/fora-badge.png' ); ?>"
-          alt="<?php esc_attr_e( 'FORA travel advisor network badge', 'jaiye-journeys' ); ?>"
-          class="ab-fora__logo"
-          loading="lazy"
-        >
-
-        <p class="ab-fora__body">
-          <?php esc_html_e( 'Jaiye Journeys is powered by FORA, the world\'s fastest-growing travel advisor network. Being a certified FORA advisor means my clients access VIP perks, room upgrades, complimentary amenities, and supplier commissions that are simply not available when booking direct.', 'jaiye-journeys' ); ?>
-        </p>
-
-      </div>
-    </div>
-  </section><!-- /.ab-fora -->
-
-
-  <!-- ============================================================
-       6. PARTNERS STRIP
-       Cream background. Auto-scrolling logo marquee.
-       Logos duplicated in the track for seamless CSS loop.
-       ============================================================ -->
-  <section
-    class="ab-partners"
-    aria-label="<?php esc_attr_e( 'Our hotel and travel partners', 'jaiye-journeys' ); ?>"
-  >
-    <div class="container">
-      <h2 class="ab-partners__heading">
-        <?php esc_html_e( 'Our Partners', 'jaiye-journeys' ); ?>
-      </h2>
-      <p class="ab-partners__sub">
-        <?php esc_html_e( 'Through FORA, Jaiye Journeys clients access some of the world\'s most exceptional hotel partnerships.', 'jaiye-journeys' ); ?>
-      </p>
-    </div>
-
-    <div class="ab-partners__marquee">
-      <div class="ab-partners__track" aria-hidden="true">
-
-        <?php
-        // First pass — semantic logos
-        foreach ( $partners as $file => $name ) :
-          $src = get_template_directory_uri() . '/assets/images/' . $file;
-        ?>
-          <img
-            src="<?php echo esc_url( $src ); ?>"
-            alt="<?php echo esc_attr( $name ); ?>"
-            class="ab-partners__logo"
-            loading="lazy"
-          >
-        <?php endforeach; ?>
-
-        <?php
-        // Second pass — duplicate for seamless loop
-        foreach ( $partners as $file => $name ) :
-          $src = get_template_directory_uri() . '/assets/images/' . $file;
-        ?>
-          <img
-            src="<?php echo esc_url( $src ); ?>"
-            alt=""
-            class="ab-partners__logo"
-            loading="lazy"
-          >
-        <?php endforeach; ?>
-
-      </div>
-    </div>
-  </section><!-- /.ab-partners -->
-
-
-  <!-- ============================================================
-       7. AROUND THE WORLD IN NUMBERS
+       5. AROUND THE WORLD IN NUMBERS
        Cream background. 2×2 stat grid on mobile, 4-col on desktop.
        ============================================================ -->
   <section
@@ -326,7 +206,7 @@ $partners = [
         <li class="ab-stat">
           <span class="ab-stat__number">234</span>
           <span class="ab-stat__label"><?php esc_html_e( 'Books Read in a Year', 'jaiye-journeys' ); ?></span>
-          <span class="ab-stat__desc"><?php esc_html_e( '234 in 2026 and it\'s only August', 'jaiye-journeys' ); ?></span>
+          <span class="ab-stat__desc"><?php esc_html_e( 'and that was only up to August 2026', 'jaiye-journeys' ); ?></span>
         </li>
 
         <li class="ab-stat">
@@ -347,7 +227,7 @@ $partners = [
 
 
   <!-- ============================================================
-       8. IN GOOD COMPANY
+       6. IN GOOD COMPANY
        Forest green background. Polaroid collage.
        Mobile: horizontal scroll strip. Desktop: overlapping row.
        ============================================================ -->
@@ -467,7 +347,7 @@ $partners = [
 
 
   <!-- ============================================================
-       9. THE STEPH EDIT
+       7. THE STEPH EDIT
        Cream background. Q&A accordion. First item open on load.
        ============================================================ -->
   <section
@@ -491,7 +371,7 @@ $partners = [
             <span class="ab-qa__icon" aria-hidden="true">+</span>
           </button>
           <div class="ab-qa__body">
-            <p class="ab-qa__answer"><?php esc_html_e( 'Indonesia for the pace and the beauty -- I keep going back and finding new reasons to stay longer. Peru for the food, the altitude, and the fact that nothing prepares you for Cusco. Colombia for the energy, the colour, and the coffee. I could talk about all three indefinitely.', 'jaiye-journeys' ); ?></p>
+            <p class="ab-qa__answer"><?php esc_html_e( 'Indonesia for the pace and the beauty. I keep going back and finding new reasons to stay longer. Peru for the food, the altitude, and the fact that nothing prepares you for Cusco. Colombia for the energy, the colour, and the coffee. I could talk about all three indefinitely.', 'jaiye-journeys' ); ?></p>
           </div>
         </div>
 
@@ -521,7 +401,7 @@ $partners = [
             <span class="ab-qa__icon" aria-hidden="true">+</span>
           </button>
           <div class="ab-qa__body">
-            <p class="ab-qa__answer"><?php esc_html_e( 'Never an actual book -- I pack my Kindle. What I do always pack is a fan and a blanket, which people find funny given the contradiction. But I run too hot or too cold and never anything in between, so both come with me every time.', 'jaiye-journeys' ); ?></p>
+            <p class="ab-qa__answer"><?php esc_html_e( 'Never an actual book. I pack my Kindle. What I do always pack is a fan and a blanket, which people find funny given the contradiction. But I run too hot or too cold and never anything in between, so both come with me every time.', 'jaiye-journeys' ); ?></p>
           </div>
         </div>
 
@@ -531,7 +411,7 @@ $partners = [
             <span class="ab-qa__icon" aria-hidden="true">+</span>
           </button>
           <div class="ab-qa__body">
-            <p class="ab-qa__answer"><?php esc_html_e( 'Lounge access. The holiday starts the moment you hit the airport, and I am always fascinated by how few people actually use their lounge access -- they would rather be in the hustle and bustle of gen pop. Not me. I am in there, settled, before the trip has even begun.', 'jaiye-journeys' ); ?></p>
+            <p class="ab-qa__answer"><?php esc_html_e( 'Lounge access. The holiday starts the moment you hit the airport, and I am always fascinated by how few people actually use their lounge access. They would rather be in the hustle and bustle of gen pop. Not me. I am in there, settled, before the trip has even begun.', 'jaiye-journeys' ); ?></p>
           </div>
         </div>
 
@@ -546,7 +426,7 @@ $partners = [
             <p class="ab-qa__answer"><?php esc_html_e( 'Fly back to Lima, then it\'s a three-and-a-half-hour drive down the coast to Huacachina and Paracas. Close the trip properly: a picnic in a private desert oasis, sandboarding down the dunes if you\'re brave, sunset drinks if you\'re not, before flying home from Lima already planning the next one.', 'jaiye-journeys' ); ?></p>
             <p class="ab-qa__answer"><?php esc_html_e( 'Fourteen days, done properly, no rushing.', 'jaiye-journeys' ); ?></p>
             <p class="ab-qa__answer"><?php esc_html_e( 'Want the Amazon in there too? Add two days. Fly to Iquitos after your first three days in Lima instead of straight to Cusco, spend three days in the rainforest (the monkey jungle, the animal sanctuary\'s rescued and endangered wildlife, and time with the communities who really live there), then connect back through Lima on to Cusco. Sixteen days total, and worth every one of them.', 'jaiye-journeys' ); ?></p>
-            <p class="ab-qa__answer"><?php esc_html_e( 'If this is the trip you\'ve been not-so-quietly manifesting, tell me.', 'jaiye-journeys' ); ?> <a href="<?php echo esc_url( home_url( '/contact/' ) ); ?>"><?php esc_html_e( 'Get in touch', 'jaiye-journeys' ); ?></a> <?php esc_html_e( 'and let\'s make it real.', 'jaiye-journeys' ); ?></p>
+            <p class="ab-qa__answer"><?php esc_html_e( 'If this is the trip you\'ve been not-so-quietly manifesting, I\'m taking a group.', 'jaiye-journeys' ); ?> <a href="<?php echo esc_url( home_url( '/trips/jj-peru/' ) ); ?>"><?php esc_html_e( 'Have a look at The Elevation Edit', 'jaiye-journeys' ); ?></a> <?php esc_html_e( 'and come with us.', 'jaiye-journeys' ); ?></p>
           </div>
         </div>
 
@@ -602,12 +482,12 @@ $partners = [
 
 
   <!-- ============================================================
-       10. TESTIMONIAL
+       8. TESTIMONIAL
        Sage background. Single large centred quote.
        ============================================================ -->
   <section
     class="ab-testimonial"
-    aria-label="<?php esc_attr_e( 'Client testimonial', 'jaiye-journeys' ); ?>"
+    aria-label="<?php esc_attr_e( 'Guest testimonial', 'jaiye-journeys' ); ?>"
   >
     <div class="container">
       <div class="ab-testimonial__inner">
@@ -629,21 +509,21 @@ $partners = [
 
 
   <!-- ============================================================
-       11. CTA STRIP
+       9. CTA STRIP
        Forest green background, cream text. Two buttons.
        ============================================================ -->
   <section
     class="ab-cta"
-    aria-label="<?php esc_attr_e( 'Plan your next journey', 'jaiye-journeys' ); ?>"
+    aria-label="<?php esc_attr_e( 'Come on a trip', 'jaiye-journeys' ); ?>"
   >
     <div class="container">
       <div class="ab-cta__inner">
 
         <h2 class="ab-cta__heading">
-          <?php esc_html_e( 'Ready to plan your next journey?', 'jaiye-journeys' ); ?>
+          <?php esc_html_e( 'Come with us?', 'jaiye-journeys' ); ?>
         </h2>
         <p class="ab-cta__sub">
-          <?php esc_html_e( 'Tell me where you want to go. I will handle everything else.', 'jaiye-journeys' ); ?>
+          <?php esc_html_e( 'Pick a trip, or ask me anything you want to know before you do.', 'jaiye-journeys' ); ?>
         </p>
 
         <div class="ab-cta__buttons">
@@ -651,13 +531,13 @@ $partners = [
             href="<?php echo esc_url( home_url( '/contact/' ) ); ?>"
             class="btn btn--ghost"
           >
-            <?php esc_html_e( 'Plan My Trip', 'jaiye-journeys' ); ?>
+            <?php esc_html_e( 'Ask Me a Question', 'jaiye-journeys' ); ?>
           </a>
           <a
             href="<?php echo esc_url( home_url( '/our-journeys/' ) ); ?>"
             class="btn btn--ghost btn--ghost-outline"
           >
-            <?php esc_html_e( 'View Our Journeys', 'jaiye-journeys' ); ?>
+            <?php esc_html_e( 'See the Trips', 'jaiye-journeys' ); ?>
           </a>
         </div>
 

@@ -27,6 +27,14 @@ step, no page builder, no plugins required by the theme.
 4. Merge to `main` and push **only when the owner says so** ("merge", "push
    live"). Afterwards, check the live pages load and show the change.
 
+## What this site is for
+
+Group trips and reading retreats that Steph hosts herself, and nothing else.
+Personal trips, private groups, hotels, flights and corporate travel belong to
+The Jaiye Concierge (thejaiyeconcierge.com), so don't describe Steph as a
+travel advisor here, and don't mention Fora or hotel perks. Trip sign-up lists
+are called "The List", never "waitlist".
+
 ## Code vs content
 
 - **Code (this repo):** layout, styles, templates, field definitions.
@@ -181,7 +189,7 @@ the site header or footer, so no tracking loads there.
 `links.php` ("Links" template, a WordPress page with slug `links`),
 `js/links.js`, `js/signup-form.js`, styles in `global.css` section 18.
 Standalone: no menu or full footer, but wp_head / wp_footer and the cookie
-banner run. Order: logo, Steph, tagline, Plan My Trip (Fora enquiry form),
+banner run. Order: logo, Steph, tagline, See the Trips,
 Upcoming Trips as a sideways carousel of trip cards read from the trips by
 slug (`$jj_links_trips`; moves every 4.5s and loops, stops on swipe / dot /
 pause, waits on hover or focus, never moves with reduced motion), quick

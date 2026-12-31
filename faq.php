@@ -7,19 +7,37 @@ get_header();
 
 $faq_categories = [
   [
-    'heading' => __( 'The Process', 'jaiye-journeys' ),
+    'heading' => __( 'Coming on a Trip', 'jaiye-journeys' ),
     'items'   => [
       [
-        'q' => __( 'How does working with Jaiye Journeys actually work?', 'jaiye-journeys' ),
-        'a' => __( 'Tell me where you want to go and what matters most. I design the options, you pick your favourite, and the only thing left on your list is showing up.', 'jaiye-journeys' ),
+        'q' => __( 'Can I come on my own?', 'jaiye-journeys' ),
+        'a' => __( 'Yes. The trips are planned with solo travellers in mind, so you\'ll have company when you want it and time to yourself when you don\'t.', 'jaiye-journeys' ),
       ],
       [
-        'q' => __( 'How far in advance should I get in touch?', 'jaiye-journeys' ),
-        'a' => __( 'For group trips and weddings, as early as you can. Six to twelve months out gives us the best shot at the right property and the right rate before someone else books it. Solo and couples travel is more forgiving, though I can move fast if your timeline is tight.', 'jaiye-journeys' ),
+        'q' => __( 'Who are the trips for?', 'jaiye-journeys' ),
+        'a' => __( 'They\'re designed with women in mind, and everyone is welcome. Partners, husbands and friends can come too.', 'jaiye-journeys' ),
       ],
       [
-        'q' => __( 'Do I need to know exactly where I want to go?', 'jaiye-journeys' ),
-        'a' => __( 'Not even a little. Some clients arrive with a destination already picked. Others just know how they want to feel when they land. Either one is a good place to start.', 'jaiye-journeys' ),
+        'q' => __( 'Who hosts the trips?', 'jaiye-journeys' ),
+        'a' => __( 'I do. I\'m Steph, the founder of Jaiye Journeys. I plan each trip and travel with you.', 'jaiye-journeys' ),
+      ],
+      [
+        'q' => __( 'How many people come?', 'jaiye-journeys' ),
+        'a' => __( 'Each trip needs at least 10 guests to go ahead, and places are limited so it still feels like a small group. If a trip doesn\'t reach its minimum, you get a full refund.', 'jaiye-journeys' ),
+      ],
+      [
+        'q' => __( 'Will I have to share a room?', 'jaiye-journeys' ),
+        'a' => __( 'Only if you\'d like to. Room options are on each trip page. You can share with a friend, be paired with another guest, or pay more for a room of your own.', 'jaiye-journeys' ),
+      ],
+      [
+        'q' => __( 'What\'s included?', 'jaiye-journeys' ),
+        'a' => __( 'Your stay, airport transfers and the group experiences listed on the trip page. Every page has a full list of what\'s included and what isn\'t.', 'jaiye-journeys' ),
+        'link' => [ home_url( '/our-journeys/' ), __( 'See the trips', 'jaiye-journeys' ) ],
+      ],
+      [
+        'q' => __( 'How do I join?', 'jaiye-journeys' ),
+        'a' => __( 'If a trip is on sale, you can book from its page. If it isn\'t yet, get on The List and you\'ll hear about prices and places first. If you\'d like to ask me something before you decide, get in touch.', 'jaiye-journeys' ),
+        'link' => [ home_url( '/contact/' ), __( 'Ask me a question', 'jaiye-journeys' ) ],
       ],
     ],
   ],
@@ -54,26 +72,9 @@ $faq_categories = [
           __( 'page.', 'jaiye-journeys' ),
         ],
       ],
-    ],
-  ],
-  [
-    'heading' => __( 'Group Trips & Celebrations', 'jaiye-journeys' ),
-    'items'   => [
       [
-        'q' => __( "What's the minimum group size?", 'jaiye-journeys' ),
-        'a' => __( '10 guests.', 'jaiye-journeys' ),
-      ],
-      [
-        'q' => __( "Can I bring a group that isn't one of your announced trips?", 'jaiye-journeys' ),
-        'a' => __( "That's most of what we do. Private groups, milestone birthdays, celebrations, all built around your dates and your vision, not our calendar.", 'jaiye-journeys' ),
-      ],
-      [
-        'q' => __( "How do you handle payments when it's a group?", 'jaiye-journeys' ),
-        'a' => __( "We always try to get everyone their own payment link. There's more than one way we can take payment depending on the trip, but either way: you get to be a guest at your own trip, not the one chasing your friends for money.", 'jaiye-journeys' ),
-      ],
-      [
-        'q' => __( 'Can my partner come?', 'jaiye-journeys' ),
-        'a' => __( 'Yes, of course. Our trips are designed with women in mind, but partners, husbands and friends of every kind are welcome.', 'jaiye-journeys' ),
+        'q' => __( 'If I\'m coming with friends, do we pay together?', 'jaiye-journeys' ),
+        'a' => __( 'You don\'t have to. Each of you can book and pay for your own place, so nobody spends the trip chasing the others for money.', 'jaiye-journeys' ),
       ],
     ],
   ],
@@ -91,11 +92,17 @@ $faq_categories = [
     ],
   ],
   [
-    'heading' => __( 'Other Things You Might Want to Know', 'jaiye-journeys' ),
+    'heading' => __( 'Before You Travel', 'jaiye-journeys' ),
     'items'   => [
       [
-        'q' => __( 'Do you handle flights?', 'jaiye-journeys' ),
-        'a' => __( 'Yes, through our Ticketing Desk, direct or on a flexible payment plan if that helps.', 'jaiye-journeys' ),
+        'q' => __( 'Are flights included?', 'jaiye-journeys' ),
+        'a' => __( 'International flights aren\'t included unless the trip page says so, so you can fly from wherever suits you. If you\'d like help booking them, I can do that at The Jaiye Concierge.', 'jaiye-journeys' ),
+        'link' => [ 'https://thejaiyeconcierge.com/', __( 'Visit The Jaiye Concierge', 'jaiye-journeys' ) ],
+      ],
+      [
+        'q' => __( 'Can you plan a trip just for me or my group?', 'jaiye-journeys' ),
+        'a' => __( 'I can, at my sister brand The Jaiye Concierge. That\'s where I plan personal trips, private groups, birthdays and other celebrations.', 'jaiye-journeys' ),
+        'link' => [ 'https://thejaiyeconcierge.com/', __( 'Visit The Jaiye Concierge', 'jaiye-journeys' ) ],
       ],
       [
         'q' => __( 'What if I have dietary requirements or need accessibility accommodations?', 'jaiye-journeys' ),
@@ -234,7 +241,7 @@ $faq_item_index = 0;
         <?php esc_html_e( 'Frequently Asked Questions', 'jaiye-journeys' ); ?>
       </h1>
       <p class="faq-hero__sub">
-        <?php esc_html_e( "Everything you'd want to know before you get in touch, and a few things you didn't think to ask.", 'jaiye-journeys' ); ?>
+        <?php esc_html_e( "What people ask before they come, and a few things you might not have thought of.", 'jaiye-journeys' ); ?>
       </p>
     </div>
   </section><!-- /.faq-hero -->
@@ -277,6 +284,9 @@ $faq_item_index = 0;
                       <?php echo esc_html( $item['a_parts'][2] ); ?>
                     <?php else : ?>
                       <?php echo esc_html( $item['a'] ); ?>
+                      <?php if ( isset( $item['link'] ) ) : ?>
+                        <a href="<?php echo esc_url( $item['link'][0] ); ?>"><?php echo esc_html( $item['link'][1] ); ?></a>
+                      <?php endif; ?>
                     <?php endif; ?>
                   </p>
                 </div>
