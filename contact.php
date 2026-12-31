@@ -47,6 +47,7 @@ get_header();
   background: var(--color-cream);
   text-align: center;
   margin: 0;
+  max-width: none;
   padding: 0 var(--container-pad) clamp(48px, 6vw, 80px);
   color: var(--color-forest);
 }
@@ -76,7 +77,7 @@ get_header();
   font-weight: var(--fw-light);
   font-size: var(--text-base);
   color: var(--color-sage);
-  margin-bottom: 32px;
+  margin: 0 auto 32px;
 }
 
 .ct-image-banner {
