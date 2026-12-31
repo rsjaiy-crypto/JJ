@@ -492,7 +492,7 @@ function jj_llms_txt() {
     $lines   = [];
     $lines[] = '# Jaiye Journeys';
     $lines[] = '';
-    $lines[] = '> Jaiye Journeys plans curated luxury group trips and private celebrations, and runs Between the Lines, its luxury reading retreats.';
+    $lines[] = '> Jaiye Journeys runs small group trips hosted by its founder, Steph, and Between the Lines, its luxury reading retreats. The trips are designed with women in mind and open to everyone, including people travelling on their own.';
     $lines[] = '';
     $lines[] = '## Between the Lines';
     $lines[] = '';
@@ -563,7 +563,6 @@ function jj_llms_txt() {
     $lines[] = '## Jaiye Journeys';
     $lines[] = '';
     $lines[] = '- [Our Journeys](' . jj_page_url( 'our-journeys' ) . '): curated group trips';
-    $lines[] = '- [Private Groups & Celebrations](' . jj_page_url( 'private-groups-celebrations' ) . '): trips planned for private groups and celebrations';
     $lines[] = '- [The Journal](' . $journal_url . '): articles from Jaiye Journeys';
     $lines[] = '- [About](' . jj_page_url( 'about' ) . '): Steph, the founder';
     $lines[] = '- [Contact](' . jj_page_url( 'contact' ) . '): hello@jaiyejourneys.com';

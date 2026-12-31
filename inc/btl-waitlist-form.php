@@ -92,7 +92,7 @@ defined( 'ABSPATH' ) || exit;
                 'Tiktok'           => __( 'TikTok', 'jaiye-journeys' ), // Saved as "Tiktok", like earlier sign-ups.
                 'Google'           => __( 'Google', 'jaiye-journeys' ),
                 'A friend told me' => __( 'A friend told me', 'jaiye-journeys' ),
-                'Travel advisor'   => __( 'Fora / Virtuoso / travel advisor network', 'jaiye-journeys' ),
+                'Travel advisor'   => __( 'A travel advisor told me', 'jaiye-journeys' ),
                 'Returning client' => __( 'Returning client', 'jaiye-journeys' ),
                 'Other'            => __( 'Other', 'jaiye-journeys' ),
             ];

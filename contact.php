@@ -43,6 +43,20 @@ get_header();
   padding-bottom: clamp(48px, 6vw, 80px);
 }
 
+.ct-elsewhere {
+  background: var(--color-cream);
+  text-align: center;
+  margin: 0;
+  padding: 0 var(--container-pad) clamp(48px, 6vw, 80px);
+  color: var(--color-forest);
+}
+
+.ct-elsewhere a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .ct-cta {
   background: var(--color-deep-green);
   text-align: center;
@@ -88,7 +102,7 @@ get_header();
   >
     <div class="container">
       <h1 class="ct-intro__line">
-        <?php esc_html_e( 'Every great trip starts with a conversation.', 'jaiye-journeys' ); ?>
+        <?php esc_html_e( 'Got a question about a trip? Ask me.', 'jaiye-journeys' ); ?>
       </h1>
     </div>
   </section><!-- /.ct-intro -->
@@ -105,10 +119,10 @@ get_header();
     <div class="ct-form__inner">
       <div class="ct-form-wrapper">
         <iframe
-          data-tally-src="https://tally.so/embed/q4kbKO?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1"
+          data-tally-src="https://tally.so/embed/aO0oRE?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1"
           loading="lazy"
           width="100%"
-          height="2654"
+          height="1100"
           frameborder="0"
           marginheight="0"
           marginwidth="0"
@@ -118,6 +132,13 @@ get_header();
       </div>
     </div>
   </section><!-- /.ct-form -->
+
+
+  <?php // Personal and private travel lives on The Jaiye Concierge now. ?>
+  <p class="ct-elsewhere">
+    <?php esc_html_e( 'Planning your own trip, a celebration or work travel?', 'jaiye-journeys' ); ?>
+    <a href="https://thejaiyeconcierge.com/" target="_blank" rel="noopener"><?php esc_html_e( 'I do that at The Jaiye Concierge', 'jaiye-journeys' ); ?></a>.
+  </p>
 
 
   <!-- ============================================================
@@ -136,16 +157,16 @@ get_header();
     aria-label="<?php esc_attr_e( 'Explore our journeys', 'jaiye-journeys' ); ?>"
   >
     <h2 class="ct-cta__heading">
-      <?php esc_html_e( 'Not ready to enquire just yet?', 'jaiye-journeys' ); ?>
+      <?php esc_html_e( 'Still looking?', 'jaiye-journeys' ); ?>
     </h2>
     <p class="ct-cta__body">
-      <?php esc_html_e( 'Browse our upcoming trips and get a feel for what\'s possible.', 'jaiye-journeys' ); ?>
+      <?php esc_html_e( 'See where we\'re going next and who each trip suits.', 'jaiye-journeys' ); ?>
     </p>
     <a
       href="<?php echo esc_url( home_url( '/our-journeys/' ) ); ?>"
       class="btn btn--ghost"
     >
-      <?php esc_html_e( 'Explore Our Journeys', 'jaiye-journeys' ); ?>
+      <?php esc_html_e( 'See the Trips', 'jaiye-journeys' ); ?>
     </a>
   </section><!-- /.ct-cta -->
 

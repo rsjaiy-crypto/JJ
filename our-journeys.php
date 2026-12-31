@@ -77,7 +77,7 @@ foreach ( $trips as $trip ) {
       <div class="oj-hero__content">
         <h1 class="oj-hero__heading"><?php esc_html_e( 'Our Journeys', 'jaiye-journeys' ); ?></h1>
         <p class="oj-hero__sub">
-          <?php esc_html_e( 'Curated group trips and literary reading retreats. Filter by where you want to go, what kind of journey it is, and how fast you want it to move.', 'jaiye-journeys' ); ?>
+          <?php esc_html_e( 'Small group trips and reading retreats, hosted by Steph. Filter by where you want to go, what kind of journey it is, and how fast you want it to move.', 'jaiye-journeys' ); ?>
         </p>
       </div>
     </div>
@@ -173,7 +173,7 @@ foreach ( $trips as $trip ) {
         </div>
 
         <p class="jfilter__empty js-jfilter-empty" hidden>
-          <?php esc_html_e( 'No journeys match those filters yet. Try widening your search, or get in touch and we will build something for you.', 'jaiye-journeys' ); ?>
+          <?php esc_html_e( 'No journeys match those filters yet. Try widening your search, or ask us what\'s coming next.', 'jaiye-journeys' ); ?>
         </p>
 
       <?php endif; ?>
@@ -192,7 +192,7 @@ foreach ( $trips as $trip ) {
           <?php esc_html_e( 'Not sure which journey is for you?', 'jaiye-journeys' ); ?>
         </h2>
         <p class="oj-cta__sub">
-          <?php esc_html_e( 'Get in touch and we will help you find your perfect journey.', 'jaiye-journeys' ); ?>
+          <?php esc_html_e( 'Tell us what you\'re after and we\'ll tell you honestly which one fits.', 'jaiye-journeys' ); ?>
         </p>
         <a
           href="<?php echo esc_url( home_url( '/contact/' ) ); ?>"

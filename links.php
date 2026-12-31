@@ -51,13 +51,10 @@ add_action( 'wp_enqueue_scripts', function () {
 // Quick links, matching the Flodesk page. [ label, address, new tab? ]
 // A link with an empty address is left off the page until it's filled in.
 $jj_links_buttons = [
-    [ __( 'Between the Lines: The Waitlist', 'jaiye-journeys' ), home_url( '/between-the-lines/?waitlist=btl' ), false ],
+    [ __( 'Between the Lines: The List', 'jaiye-journeys' ), home_url( '/between-the-lines/?waitlist=btl' ), false ],
     [ __( 'Between the Lines: Reading Retreats', 'jaiye-journeys' ), home_url( '/between-the-lines/' ), false ],
-    [ __( 'Flight Request', 'jaiye-journeys' ), 'https://tally.so/r/eq6rp0', true ],
     [ __( 'Explore Jaiye Journeys', 'jaiye-journeys' ), home_url( '/' ), false ],
     [ __( 'Book your Viator experiences', 'jaiye-journeys' ), 'https://www.viator.com/en-GB/?pid=P00058688&uid=U00684406&mcid=58086&currency=GBP', true ],
-    [ __( 'Our Partners', 'jaiye-journeys' ), 'https://www.foratravel.com/partners/regina-jaiyeola', true ],
-    [ __( 'Fora Advisor Profile', 'jaiye-journeys' ), 'https://www.foratravel.com/advisor/regina-jaiyeola', true ],
     [ __( 'The Jaiye Concierge', 'jaiye-journeys' ), 'https://thejaiyeconcierge.com', true ],
 ];
 $jj_links_buttons = array_filter( $jj_links_buttons, function ( $button ) {
@@ -96,15 +93,13 @@ $jj_links_buttons = array_filter( $jj_links_buttons, function ( $button ) {
       width="112"
       height="112"
     >
-    <h1 class="links__tagline"><?php esc_html_e( 'Curated Travel to Enjoy Life.', 'jaiye-journeys' ); ?></h1>
-    <p class="links__subline"><?php esc_html_e( 'The trip everyone remembers. The planning nobody sees.', 'jaiye-journeys' ); ?></p>
+    <h1 class="links__tagline"><?php esc_html_e( 'Group Travel to Enjoy Life.', 'jaiye-journeys' ); ?></h1>
+    <p class="links__subline"><?php esc_html_e( 'Small group trips and reading retreats, hosted by Steph.', 'jaiye-journeys' ); ?></p>
   </header>
 
   <!-- 4. Primary button -->
-  <?php // The Fora enquiry form, as on the Flodesk page (its one-off Facebook click ID removed). ?>
-  <a href="<?php echo esc_url( 'https://secure.foratravel.com/intake/jaiye-journeys/u0EhQCy0A5?utm_source=ig&utm_medium=social&utm_content=link_in_bio' ); ?>" class="btn btn--primary links__btn links__btn--main" target="_blank" rel="noopener">
-    <?php esc_html_e( 'Plan My Trip', 'jaiye-journeys' ); ?>
-    <span class="sr-only"><?php esc_html_e( '(opens in a new tab)', 'jaiye-journeys' ); ?></span>
+  <a href="<?php echo esc_url( home_url( '/our-journeys/' ) ); ?>" class="btn btn--primary links__btn links__btn--main">
+    <?php esc_html_e( 'See the Trips', 'jaiye-journeys' ); ?>
   </a>
 
   <!-- 5. Upcoming trips (same cards as the homepage) -->

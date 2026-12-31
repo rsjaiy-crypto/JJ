@@ -683,6 +683,15 @@ textarea::placeholder {
   line-height: 1.15;
 }
 
+/* Paragraphs have a max width, so small centred labels need centring too. */
+.section-header--center .overline,
+.fp-testimonials__headline-name,
+.ab-stats__overline,
+.ab-collage__overline,
+.ab-qa__overline {
+  margin-inline: auto;
+}
+
 .section-header--center .section-header__title {
   margin-inline: auto;
   max-width: 22ch;
@@ -2450,132 +2459,6 @@ textarea::placeholder {
 }
 
 
-/* --------------------------------------------------------------------------
-   FORA section — deep green bg, centred
-   -------------------------------------------------------------------------- */
-
-.ab-fora {
-  padding-block: var(--section-gap);
-  background-color: var(--color-deep-green);
-}
-
-.ab-fora__inner {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  gap: var(--space-6);
-  max-width: 680px;
-  margin-inline: auto;
-}
-
-.ab-fora__eyebrow {
-  color: var(--color-salmon);
-  margin: 0;
-}
-
-.ab-fora__monogram {
-  max-width: 60px;
-  width: 100%;
-  height: auto;
-  margin-bottom: var(--space-4);
-}
-
-.ab-fora__logo {
-  max-width: 200px;
-  width: 100%;
-  height: auto;
-}
-
-.ab-fora__body {
-  font-size: var(--text-base);
-  font-weight: var(--fw-light);
-  line-height: 1.8;
-  color: color-mix(in srgb, var(--color-cream) 80%, transparent);
-  max-width: none;
-  margin: 0;
-}
-
-@media (min-width: 768px) {
-  .ab-fora__body {
-    font-size: var(--text-md);
-  }
-}
-
-
-/* --------------------------------------------------------------------------
-   Partners strip — cream bg, auto-scrolling marquee
-   -------------------------------------------------------------------------- */
-
-.ab-partners {
-  padding-block: var(--section-gap);
-  background-color: var(--color-cream);
-  overflow: hidden;
-}
-
-.ab-partners__heading {
-  font-family: var(--font-heading);
-  font-size: var(--text-3xl);
-  font-weight: var(--fw-regular);
-  color: var(--color-deep-green);
-  text-align: center;
-  margin-bottom: var(--space-4);
-}
-
-.ab-partners__sub {
-  font-size: var(--text-base);
-  font-weight: var(--fw-light);
-  color: var(--color-text-muted);
-  line-height: 1.7;
-  text-align: center;
-  max-width: 56ch;
-  margin-inline: auto;
-  margin-bottom: var(--space-12);
-}
-
-.ab-partners__marquee {
-  overflow: hidden;
-  width: 100%;
-}
-
-.ab-partners__track {
-  display: flex;
-  align-items: center;
-  gap: 120px;
-  width: max-content;
-  animation: partners-scroll 90s linear infinite;
-}
-
-.ab-partners__logo {
-  min-height: 60px;
-  max-height: 80px;
-  width: auto;
-  display: block;
-  flex-shrink: 0;
-  opacity: 1;
-}
-
-@keyframes partners-scroll {
-  from { transform: translateX(0); }
-  to   { transform: translateX(-50%); }
-}
-
-@media (min-width: 1200px) {
-  .ab-partners__track {
-    animation-duration: 60s;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .ab-partners__track {
-    animation: none;
-    flex-wrap: wrap;
-    justify-content: center;
-    width: 100%;
-  }
-}
-
-
 /* ==========================================================================
    ABOUT PAGE — NEW SECTIONS
    (7) Around the World in Numbers  .ab-stats-
@@ -2608,7 +2491,7 @@ textarea::placeholder {
 
 .ab-stats__grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--space-5);
 }
 
@@ -2653,7 +2536,7 @@ textarea::placeholder {
 
 @media (min-width: 768px) {
   .ab-stats__grid {
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
 
@@ -2663,6 +2546,7 @@ textarea::placeholder {
    -------------------------------------------------------------------------- */
 
 .ab-collage {
+  overflow-x: clip; /* tilted photos must not widen the page */
   padding-block: clamp(40px, 5vw, 64px);
   background-color: var(--color-forest);
 }

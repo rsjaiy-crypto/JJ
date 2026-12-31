@@ -29,15 +29,15 @@ defined( 'ABSPATH' ) || exit;
     </div>
   </section>
 <?php else : ?>
-  <section class="jp-cta" aria-label="<?php esc_attr_e( 'Plan your trip', 'jaiye-journeys' ); ?>">
+  <section class="jp-cta" aria-label="<?php esc_attr_e( 'Come on a trip', 'jaiye-journeys' ); ?>">
     <span class="overline jp-cta__overline"><?php esc_html_e( 'Jaiye Journeys', 'jaiye-journeys' ); ?></span>
-    <h2 class="jp-cta__title"><?php esc_html_e( 'Ready to make the trip real?', 'jaiye-journeys' ); ?></h2>
+    <h2 class="jp-cta__title"><?php esc_html_e( 'Come and see it with us.', 'jaiye-journeys' ); ?></h2>
     <p class="jp-cta__body">
-      <?php esc_html_e( 'From the page to the destination. Let\'s plan your next journey.', 'jaiye-journeys' ); ?>
+      <?php esc_html_e( 'Our group trips are small, hosted by Steph and open to anyone travelling on their own.', 'jaiye-journeys' ); ?>
     </p>
     <div class="jp-cta__actions">
-      <a href="<?php echo esc_url( jj_page_url( 'contact' ) ); ?>" class="btn btn--accent">
-        <?php esc_html_e( 'Plan My Trip', 'jaiye-journeys' ); ?>
+      <a href="<?php echo esc_url( jj_page_url( 'our-journeys' ) ); ?>" class="btn btn--accent">
+        <?php esc_html_e( 'See the Trips', 'jaiye-journeys' ); ?>
       </a>
     </div>
   </section>
