@@ -223,7 +223,7 @@ triggers the "JJ: General welcome" flow.
 `client-love.php`, `inc/client-love.php` (the reviews, and adding the page
 once), `css/client-love.css`. Photos go in `assets/images/love/`, named as in
 the reviews list; a review with no photo shows as words only. Keep clients'
-own words and spelling, and keep the Remote Year line. Trips Steph hosts go
+own words and spelling, and say "with Remote Year" on trips from those days. Trips Steph hosts go
 here; reviews for trips she arranged for someone else go on The Jaiye
 Concierge's own `/client-love/`. The two pages link to each other.
 

@@ -46,7 +46,6 @@ $love_groups = [
           <blockquote class="love-review__quote"><p>“<?php echo esc_html( $r['quote'] ); ?>”</p></blockquote>
         </figure>
       <?php endforeach; ?>
-      <p class="love-reviews__note"><?php esc_html_e( 'Some of these are from travellers I looked after while leading trips with Remote Year, before I started Jaiye Journeys.', 'jaiye-journeys' ); ?></p>
     </div>
   </section>
 

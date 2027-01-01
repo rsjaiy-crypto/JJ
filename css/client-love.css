@@ -83,13 +83,6 @@
   max-width: 36ch;
 }
 
-.love-reviews__note {
-  margin-top: var(--space-8);
-  font-size: var(--text-sm);
-  color: var(--color-forest);
-  max-width: 60ch;
-}
-
 .love-groups { display: grid; }
 
 .love-groups figure { position: relative; margin: 0; }
@@ -127,3 +120,5 @@
   .love-review { grid-template-columns: minmax(220px, 1fr) 2.2fr; gap: clamp(var(--space-8), 6vw, var(--space-24)); }
   .love-review__quote { order: 0; }
 }
+
+.love-review:last-child { border-bottom: 0; padding-bottom: 0; }
