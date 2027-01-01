@@ -183,6 +183,11 @@ the site header or footer, so no tracking loads there.
 - **Dates & Payment Terms** (box key `booking`): payment terms note and
   departures. **Booking Page** (`booking_page`): deposits, payment plan
   dates, rooms.
+- A sticky **"Jump to"** bar tops Edit Trip (`jj_trip_jump_menu()` on
+  `edit_form_top`, built from the schema): a link per box plus Retreat
+  dates, Payment dates, Twice-a-month dates, Rooms, Day by day and FAQs
+  (repeaters carry `id="jj-field-<key>"`). `assets/admin/trip-meta.js`
+  opens a folded box before jumping and highlights the target.
 
 ### Links page (link in bio, /links/)
 

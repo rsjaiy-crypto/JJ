@@ -192,3 +192,79 @@
 .jj-trip-live--coming-soon { color: #996800; }
 .jj-trip-live--open { color: #00753a; }
 .jj-trip-live--sold-out { color: #b32d2e; }
+
+/* ── "Jump to" bar (jj_trip_jump_menu) ─────────────────────────────
+   Sticks under the admin bar for the whole Edit Trip screen; wraps on
+   wide screens, scrolls sideways on phones. */
+
+.jj-trip-jump {
+  position: sticky;
+  top: 32px;
+  z-index: 90;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 16px;
+  padding: 8px 10px;
+  background: #fff;
+  border: 1px solid #c3c4c7;
+  border-radius: 4px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.jj-trip-jump__label {
+  margin-right: 4px;
+  font-weight: 600;
+  color: #1d2327;
+}
+
+.jj-trip-jump a {
+  display: inline-block;
+  padding: 4px 10px;
+  border: 1px solid #dcdcde;
+  border-radius: 999px;
+  color: #093923;
+  text-decoration: none;
+  white-space: nowrap;
+  line-height: 1.6;
+}
+
+.jj-trip-jump a:hover,
+.jj-trip-jump a:focus {
+  background: #093923;
+  border-color: #093923;
+  color: #f5e9db;
+  box-shadow: none;
+}
+
+@media screen and (max-width: 782px) {
+  .jj-trip-jump {
+    top: 46px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+/* Land below the sticky bar, not under it. */
+.post-type-trip .postbox,
+.post-type-trip .jj-trip-repeater {
+  scroll-margin-top: 140px;
+}
+
+@media screen and (max-width: 782px) {
+  .post-type-trip .postbox,
+  .post-type-trip .jj-trip-repeater {
+    scroll-margin-top: 120px;
+  }
+}
+
+@keyframes jj-trip-jumped {
+  from { box-shadow: 0 0 0 3px #e48168; }
+  to   { box-shadow: 0 0 0 3px rgba(228, 129, 104, 0); }
+}
+
+.jj-trip-jumped {
+  animation: jj-trip-jumped 1.6s ease-out;
+}

@@ -182,12 +182,43 @@
 		} );
 	}
 
+	/* ── "Jump to" bar (jj_trip_jump_menu) ──────────────────────── */
+
+	// A link to a box or a list inside a folded box opens the box first, so
+	// the jump lands on something visible, then briefly highlights it.
+	function bindJumpMenu() {
+		var menu = document.querySelector( '.js-trip-jump' );
+		if ( ! menu ) return;
+
+		menu.addEventListener( 'click', function ( e ) {
+			var link = e.target.closest( 'a[href^="#"]' );
+			if ( ! link ) return;
+			var target = document.getElementById( link.getAttribute( 'href' ).slice( 1 ) );
+			if ( ! target ) return;
+			e.preventDefault();
+
+			var box = target.closest( '.postbox' );
+			if ( box && box.classList.contains( 'closed' ) ) {
+				box.classList.remove( 'closed' );
+				var toggle = box.querySelector( '.handlediv' );
+				if ( toggle ) toggle.setAttribute( 'aria-expanded', 'true' );
+			}
+
+			target.scrollIntoView( { behavior: 'smooth', block: 'start' } );
+			target.classList.remove( 'jj-trip-jumped' );
+			void target.offsetWidth; // restart the highlight
+			target.classList.add( 'jj-trip-jumped' );
+			if ( history.replaceState ) history.replaceState( null, '', link.getAttribute( 'href' ) );
+		} );
+	}
+
 	/* ── Init ────────────────────────────────────────────────────── */
 
 	document.addEventListener( 'DOMContentLoaded', function () {
 		bindMedia( document );
 		bindMeters( document );
 		bindTagGroups( document );
+		bindJumpMenu();
 
 		document.querySelectorAll( '.jj-trip-repeater' ).forEach( function ( repeater ) {
 			renumber( repeater );

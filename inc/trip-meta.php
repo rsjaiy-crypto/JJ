@@ -297,7 +297,7 @@ function jj_trip_render_repeater( $key, $field, $post_id ) {
     $rows      = jj_trip_rows( $key, $post_id );
     $row_label = isset( $field['row_label'] ) ? $field['row_label'] : __( 'Row', 'jaiye-journeys' );
 
-    echo '<div class="jj-trip-repeater" data-key="' . esc_attr( $key ) . '" data-row-label="' . esc_attr( $row_label ) . '">';
+    echo '<div class="jj-trip-repeater" id="jj-field-' . esc_attr( $key ) . '" data-key="' . esc_attr( $key ) . '" data-row-label="' . esc_attr( $row_label ) . '">';
     echo '<h4 class="jj-trip-repeater__title">' . esc_html( $field['label'] ) . '</h4>';
 
     if ( ! empty( $field['desc'] ) ) {
@@ -508,6 +508,55 @@ function jj_trip_admin_assets( $hook ) {
     );
 }
 add_action( 'admin_enqueue_scripts', 'jj_trip_admin_assets' );
+
+
+/**
+ * A sticky "Jump to" bar at the top of Edit Trip, so the long screen can be
+ * crossed in one tap: every box, plus the lists people look for most (dates,
+ * payment dates, rooms, days, FAQs). Built from the schema, so new boxes
+ * appear by themselves. assets/admin/trip-meta.js opens a folded box on
+ * the way.
+ *
+ * @param WP_Post $post Current post.
+ */
+function jj_trip_jump_menu( $post ) {
+    if ( 'trip' !== $post->post_type ) {
+        return;
+    }
+
+    // Lists worth their own link, under the box they sit in.
+    $lists = [
+        'departures'             => __( 'Retreat dates', 'jaiye-journeys' ),
+        'instalment_dates'       => __( 'Payment dates', 'jaiye-journeys' ),
+        'instalment_dates_twice' => __( 'Twice-a-month dates', 'jaiye-journeys' ),
+        'rooms'                  => __( 'Rooms', 'jaiye-journeys' ),
+        'days'                   => __( 'Day by day', 'jaiye-journeys' ),
+        'faqs'                   => __( 'FAQs', 'jaiye-journeys' ),
+    ];
+
+    // Each box, then its linked lists. A box that is nothing but one
+    // linked list (Day by Day) gets just the list's link.
+    $links = [];
+    foreach ( jj_trip_schema() as $box_id => $box ) {
+        $listed = array_intersect_key( $lists, $box['fields'] );
+        if ( count( $box['fields'] ) > count( $listed ) ) {
+            $links[] = [ '#jj-trip-' . $box_id, $box['title'] ];
+        }
+        foreach ( $listed as $key => $label ) {
+            $links[] = [ '#jj-field-' . $key, $label ];
+        }
+    }
+    $links[] = [ '#jj-trip-places', __( 'Places sold', 'jaiye-journeys' ) ];
+    ?>
+    <nav class="jj-trip-jump js-trip-jump" aria-label="<?php esc_attr_e( 'Jump to a part of this trip', 'jaiye-journeys' ); ?>">
+      <span class="jj-trip-jump__label"><?php esc_html_e( 'Jump to', 'jaiye-journeys' ); ?></span>
+      <?php foreach ( $links as $link ) : ?>
+        <a href="<?php echo esc_attr( $link[0] ); ?>"><?php echo esc_html( $link[1] ); ?></a>
+      <?php endforeach; ?>
+    </nav>
+    <?php
+}
+add_action( 'edit_form_top', 'jj_trip_jump_menu' );
 
 
 /**
