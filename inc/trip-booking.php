@@ -308,13 +308,20 @@ function jj_booking_discount_amount( $discount, $total, $most ) {
  *
  * @param string $code     As typed.
  * @param string $currency gbp|usd.
+ * @param int    $post_id  Trip ID, to refuse codes the trip blocks.
  * @return array|WP_Error code, percent, amount (minor units), label, full.
  */
-function jj_booking_discount( $code, $currency ) {
+function jj_booking_discount( $code, $currency, $post_id = 0 ) {
     $code    = strtoupper( preg_replace( '/[^A-Za-z0-9_-]/', '', (string) $code ) );
     $invalid = new WP_Error( 'jj_code', __( 'Sorry, that code isn’t recognised.', 'jaiye-journeys' ) );
     if ( '' === $code || strlen( $code ) > 64 ) {
         return $invalid;
+    }
+
+    // Codes the trip doesn't accept (Edit Trip → Booking Page).
+    $blocked = $post_id ? preg_split( '/[\s,]+/', strtoupper( (string) jj_trip_field( 'blocked_codes', $post_id, '' ) ), -1, PREG_SPLIT_NO_EMPTY ) : [];
+    if ( in_array( $code, $blocked, true ) ) {
+        return new WP_Error( 'jj_code', __( 'Sorry, that code can’t be used on this trip.', 'jaiye-journeys' ) );
     }
 
     // A minute's cache keeps repeat checks of the same code off Stripe.
@@ -1019,7 +1026,7 @@ function jj_trip_start_checkout( $trip_id ) {
     // Settings lets guests use when paying in full.
     $discount = null;
     if ( '' !== trim( $code ) ) {
-        $discount = jj_booking_discount( $code, $currency );
+        $discount = jj_booking_discount( $code, $currency, $trip_id );
         if ( is_wp_error( $discount ) ) {
             $fail( 'code' );
         }
@@ -1742,7 +1749,7 @@ function jj_booking_discount_check( $request ) {
         return new WP_REST_Response( [ 'message' => __( 'Sorry, that code isn’t recognised.', 'jaiye-journeys' ) ], 400 );
     }
 
-    $discount = jj_booking_discount( $request['code'], $currency );
+    $discount = jj_booking_discount( $request['code'], $currency, $trip_id );
     if ( is_wp_error( $discount ) ) {
         return new WP_REST_Response( [ 'message' => $discount->get_error_message() ], 400 );
     }

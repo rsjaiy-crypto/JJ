@@ -140,7 +140,9 @@ or **pay in full** (the room's discounted pay-in-full price).
   payment is smaller. Codes are plan-only **unless listed in Booking
   Settings → "Codes that also work paying in full"** (`jj_booking_full_codes`;
   BTLREADS10, the old waitlist code, expired October 2026); those also come off the pay-in-full
-  price, stacking with its discount. Partner codes stay plan-only. The booking page checks codes via
+  price, stacking with its discount. Partner codes stay plan-only. A trip can
+  refuse codes: Edit Trip → Booking Page → "Discount codes that don't work on
+  this trip" (`blocked_codes`; Marrakesh blocks JAIYEJAIYE10). The booking page checks codes via
   `/wp-json/jj/v1/discount` and checkout checks again. Stripe doesn't count
   redemptions (the discount is built into our amounts), so
   `jj_booking_discount_uses()` counts bookings with the code against any

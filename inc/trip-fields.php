@@ -286,6 +286,11 @@ function jj_trip_schema() {
                         'date' => [ 'type' => 'date', 'label' => __( 'Date', 'jaiye-journeys' ) ],
                     ],
                 ],
+                'blocked_codes'  => [
+                    'type'  => 'text',
+                    'label' => __( 'Discount codes that don’t work on this trip', 'jaiye-journeys' ),
+                    'desc'  => __( 'Separate several with commas. They keep working on your other trips. Blank accepts every code.', 'jaiye-journeys' ),
+                ],
                 'rooms'          => [
                     'type'      => 'repeater',
                     'label'     => __( 'Rooms', 'jaiye-journeys' ),
