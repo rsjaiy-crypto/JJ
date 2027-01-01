@@ -78,3 +78,22 @@ function jj_client_love_add_page() {
     ] );
 }
 add_action( 'init', 'jj_client_love_add_page', 20 );
+
+/**
+ * A plainer Client Love page was made by hand in WordPress on 1 January 2027,
+ * just before this design went live. Steph chose this design, so this switches
+ * that page to it, once. The page's own text stays saved in WordPress.
+ */
+function jj_client_love_use_template() {
+    if ( get_option( 'jj_client_love_template_set' ) ) {
+        return;
+    }
+    $page = get_page_by_path( 'client-love' );
+    if ( ! $page ) {
+        return;
+    }
+    update_option( 'jj_client_love_template_set', 1 );
+    update_post_meta( $page->ID, '_wp_page_template', 'client-love.php' );
+    clean_post_cache( $page->ID );
+}
+add_action( 'init', 'jj_client_love_use_template', 21 );
