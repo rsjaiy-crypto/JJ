@@ -2174,7 +2174,7 @@ function jj_booking_settings_page() {
           <tr>
             <th scope="row"><label for="jj-full-codes"><?php esc_html_e( 'Codes that also work paying in full', 'jaiye-journeys' ); ?></label></th>
             <td>
-              <input type="text" id="jj-full-codes" name="<?php echo esc_attr( JJ_BOOKING_FULL_CODES_OPTION ); ?>" value="<?php echo esc_attr( get_option( JJ_BOOKING_FULL_CODES_OPTION ) ); ?>" class="regular-text" placeholder="BTLREADS10">
+              <input type="text" id="jj-full-codes" name="<?php echo esc_attr( JJ_BOOKING_FULL_CODES_OPTION ); ?>" value="<?php echo esc_attr( get_option( JJ_BOOKING_FULL_CODES_OPTION ) ); ?>" class="regular-text" placeholder="CODE10">
               <p class="description"><?php esc_html_e( 'Discount codes normally work with the payment plan only. Codes listed here (separate several with commas) also work when paying in full, on top of the pay-in-full price. Make the codes themselves in Stripe.', 'jaiye-journeys' ); ?></p>
             </td>
           </tr>

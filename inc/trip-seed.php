@@ -639,7 +639,7 @@ function jj_trip_seed_definitions() {
                 'departures' => [
                     [
                         'year'         => '2027',
-                        'dates'        => '18 – 23 March',
+                        'dates'        => '8 – 13 July',
                         'availability' => 'The List is open',
                         'status'       => 'limited',
                     ],
@@ -761,7 +761,7 @@ function jj_trip_seed_definitions() {
                     ],
                     [
                         'title'    => 'Weather',
-                        'body'     => 'March in Marrakesh runs 20–24°C by day and cools sharply after dark. The Agafay evening is genuinely cold, so bring a proper layer.',
+                        'body'     => 'July in Marrakesh is hot and dry: expect around 38-40°C by day, with warm evenings that stay in the low twenties. Bring sun protection (hat, sunglasses, high-factor sunscreen) and light layers for air-conditioned interiors and the drive out to the Agafay.',
                         'icon'     => 'sun',
                         'featured' => '',
                     ],

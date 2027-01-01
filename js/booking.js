@@ -316,7 +316,7 @@
 					var li = document.createElement( 'li' );
 					var d  = document.createElement( 'span' );
 					var a  = document.createElement( 'span' );
-					d.textContent = dates[ i ];
+					d.textContent = dates[ i ] + ( i === payments.length - 1 ? list.getAttribute( 'data-final' ) || '' : '' );
 					a.textContent = money( amount );
 					li.appendChild( d );
 					li.appendChild( a );

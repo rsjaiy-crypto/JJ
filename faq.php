@@ -5,6 +5,21 @@
 
 get_header();
 
+// The Marrakesh retreat's final payment date, read from the trip so this
+// answer always matches the booking page. Left out once no dates are ahead.
+$faq_final_payment = '';
+$faq_marrakesh     = get_page_by_path( 'btl-marrakech', OBJECT, 'trip' );
+if ( $faq_marrakesh && 'open' === jj_trip_public_status( $faq_marrakesh->ID ) ) {
+  $faq_plan_dates = jj_trip_plan_dates( $faq_marrakesh->ID );
+  if ( $faq_plan_dates ) {
+    $faq_final_payment = sprintf(
+      /* translators: %s: final payment date, e.g. 8 June 2027 */
+      __( 'For Between the Lines Marrakesh, the balance is split into equal monthly payments, with the final one on %s. The earlier you book, the smaller each payment.', 'jaiye-journeys' ),
+      wp_date( 'j F Y', end( $faq_plan_dates ) )
+    );
+  }
+}
+
 $faq_categories = [
   [
     'heading' => __( 'Coming on a Trip', 'jaiye-journeys' ),
@@ -54,7 +69,7 @@ $faq_categories = [
       ],
       [
         'q' => __( 'Can I pay in instalments?', 'jaiye-journeys' ),
-        'a' => __( 'Yes, with a monthly payment plan and no interest for spreading it out. Your payment dates are confirmed when you book. Life happens, budgets breathe.', 'jaiye-journeys' ),
+        'a' => trim( __( 'Yes, with a monthly payment plan and no interest for spreading it out. Your payment dates are confirmed when you book. Life happens, budgets breathe.', 'jaiye-journeys' ) . ' ' . $faq_final_payment ),
       ],
       [
         'q'       => __( 'What if I change my mind right after booking?', 'jaiye-journeys' ),

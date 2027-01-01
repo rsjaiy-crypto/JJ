@@ -109,6 +109,8 @@ while ( have_posts() ) :
         return wp_date( 'j M Y', $ts );
     };
     $date_labels = array_map( $date_label, $plan_dates );
+    // Marks the last date in the payment schedule; js/booking.js uses it too.
+    $final_note  = ' ' . __( '(final payment)', 'jaiye-journeys' );
     $twice_labels = array_map( $date_label, $twice_dates );
 
     // Room price lines, one per currency; CSS shows the chosen currency's.
@@ -464,10 +466,10 @@ while ( have_posts() ) :
                 <span><?php esc_html_e( 'Due today', 'jaiye-journeys' ); ?></span>
                 <span data-summary="due"><?php echo esc_html( $first ? jj_booking_money( $first['today'], $currency ) : '' ); ?></span>
               </div>
-              <ol class="booking-summary__plan" data-summary="plan" <?php echo ( $first && $first['plan'] ) ? '' : 'hidden'; ?>>
+              <ol class="booking-summary__plan" data-summary="plan" data-final="<?php echo esc_attr( $final_note ); ?>" <?php echo ( $first && $first['plan'] ) ? '' : 'hidden'; ?>>
                 <?php if ( $first ) : ?>
-                  <?php foreach ( $first['plan'] as $payment ) : ?>
-                    <li><span><?php echo esc_html( wp_date( 'j M Y', $payment[0] ) ); ?></span><span><?php echo esc_html( jj_booking_money( $payment[1], $currency ) ); ?></span></li>
+                  <?php foreach ( $first['plan'] as $i => $payment ) : ?>
+                    <li><span><?php echo esc_html( wp_date( 'j M Y', $payment[0] ) . ( $i === count( $first['plan'] ) - 1 ? $final_note : '' ) ); ?></span><span><?php echo esc_html( jj_booking_money( $payment[1], $currency ) ); ?></span></li>
                   <?php endforeach; ?>
                 <?php endif; ?>
               </ol>

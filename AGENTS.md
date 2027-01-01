@@ -138,8 +138,8 @@ or **pay in full** (the room's discounted pay-in-full price).
   Coupons, as a promotion code or a coupon ID). On the **payment plan** the
   code comes off the balance, so the deposit stays the same and every later
   payment is smaller. Codes are plan-only **unless listed in Booking
-  Settings → "Codes that also work paying in full"** (`jj_booking_full_codes`,
-  e.g. the waitlist code BTLREADS10); those also come off the pay-in-full
+  Settings → "Codes that also work paying in full"** (`jj_booking_full_codes`;
+  BTLREADS10, the old waitlist code, expired October 2026); those also come off the pay-in-full
   price, stacking with its discount. Partner codes stay plan-only. The booking page checks codes via
   `/wp-json/jj/v1/discount` and checkout checks again. Stripe doesn't count
   redemptions (the discount is built into our amounts), so
