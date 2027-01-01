@@ -218,6 +218,15 @@ triggers the "JJ: General welcome" flow.
 - Every card uses `jj_trip_status_tag()` and the call to action "Step inside".
   Every trip page ends with the "Other journeys" button.
 
+### Client Love page (/client-love/, January 2027)
+
+`client-love.php`, `inc/client-love.php` (the reviews, and adding the page
+once), `css/client-love.css`. Photos go in `assets/images/love/`, named as in
+the reviews list; a review with no photo shows as words only. Keep clients'
+own words and spelling, and keep the Remote Year line. Trips Steph hosts go
+here; reviews for trips she arranged for someone else go on The Jaiye
+Concierge's own `/client-love/`. The two pages link to each other.
+
 ### Search and AI readability (October 2026)
 
 - `inc/seo.php`: the Between the Lines FAQ copy (`jj_btl_faqs()`, used by

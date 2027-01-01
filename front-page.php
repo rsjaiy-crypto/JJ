@@ -310,6 +310,10 @@ get_header();
         </article>
 
       </div><!-- /.fp-testimonials__track -->
+
+      <p class="fp-testimonials__more">
+        <a href="<?php echo esc_url( home_url( '/client-love/' ) ); ?>"><?php esc_html_e( 'Read more client love', 'jaiye-journeys' ); ?></a>
+      </p>
     </div><!-- /.container -->
   </section><!-- /.fp-testimonials -->
 

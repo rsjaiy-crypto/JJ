@@ -23,6 +23,7 @@ require_once get_template_directory() . '/inc/trip-booking.php';
 require_once get_template_directory() . '/inc/manage.php';
 require_once get_template_directory() . '/inc/btl-waitlist.php';
 require_once get_template_directory() . '/inc/journal.php';
+require_once get_template_directory() . '/inc/client-love.php';
 require_once get_template_directory() . '/inc/seo.php';
 require_once get_template_directory() . '/inc/trip-seed.php';
 
@@ -141,6 +142,16 @@ function jaiye_enqueue_assets() {
             [],
             filemtime( get_template_directory() . '/js/journeys.js' ),
             true
+        );
+    }
+
+    // Client Love page.
+    if ( is_page_template( 'client-love.php' ) ) {
+        wp_enqueue_style(
+            'jaiye-client-love',
+            get_template_directory_uri() . '/css/client-love.css',
+            [ 'jaiye-global' ],
+            filemtime( get_template_directory() . '/css/client-love.css' )
         );
     }
 

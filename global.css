@@ -1516,6 +1516,16 @@ textarea::placeholder {
   opacity: 0.75;
 }
 
+.fp-testimonials__more {
+  margin: var(--space-8) auto 0;
+  text-align: center;
+}
+
+.fp-testimonials__more a {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
 /* Scroll track — negative margin trick to allow full-bleed scroll on mobile */
 .fp-testimonials__track {
   display: flex;

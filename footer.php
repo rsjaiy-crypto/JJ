@@ -43,6 +43,7 @@
                     'our-journeys'      => 'Our Journeys',
                     'between-the-lines' => 'Between the Lines',
                     'about'             => 'About',
+                    'client-love'       => 'Client Love',
                     'contact'           => 'Contact',
                     'faq'               => 'FAQ',
                 ];

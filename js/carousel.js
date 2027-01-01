@@ -36,7 +36,7 @@
 			return btn;
 		} );
 
-		section.querySelector( '.container' ).appendChild( dotsWrap );
+		track.insertAdjacentElement( 'afterend', dotsWrap );
 	}
 
 	/* ── slide logic ─────────────────────────────────────── */
